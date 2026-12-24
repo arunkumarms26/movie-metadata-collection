@@ -19,6 +19,12 @@ The dataset includes:
 - Release Date
 - Average Rating
 - Vote Count
+  
+## 🔗 Kaggle Dataset
+
+The dataset is available on Kaggle:
+
+[Trending Movies Over the Years – Kaggle](https://www.kaggle.com/datasets/arunkumarms1/trending-movies-over-the-years)
 
 ## 🛠️ Technologies Used
 
